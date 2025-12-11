@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="title">Tic Tac Toe</h1>
+
+  <div class="game">
+    <button class="box"></button>
+    <button class="box"></button>
+    <button class="box"></button>
+
+    <button class="box"></button>
+    <button class="box"></button>
+    <button class="box"></button>
+
+    <button class="box"></button>
+    <button class="box"></button>
+    <button class="box"></button>
+  </div>
+
+  <button id="reset-btn">Reset Game</button>
+
+  <!-- Winner Screen -->
+  <div id="winner-screen" class="hide winner-screen">
+    <div class="winner-popup">
+      <h1 class="congrats-text">🎉 Congratulations! 🎉</h1>
+      <h2 id="winner-text"></h2>
+
+      <div class="emoji-burst">🥳✨🎉✨🥳</div>
+
+      <button id="new-btn">Play Again</button>
+    </div>
+  </div>
+
+  <!-- Sound -->
+  <audio id="win-sound" src="win.mp3"></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
